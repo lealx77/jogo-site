@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sapo Ninja - O Jogo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-logo">SAPO NINJA</div>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#como-jogar">Como Jogar</a></li>
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#mostruario">Galeria</a></li>
+    </ul>
+    <button id="theme-btn" onclick="toggleTheme()">Tema Claro</button>
+  </nav>
+
+  <!-- HERO -->
+  <div id="hero">
+    <div class="gear gear-1">&#9881;</div>
+    <div class="gear gear-2">&#9881;</div>
+    <div class="gear gear-3">&#9881;</div>
+
+    <div class="platform platform-1"></div>
+    <div class="platform platform-2"></div>
+    <div class="platform platform-3"></div>
+
+    <span class="pixel-frog">&#129367;</span>
+    <h1 class="hero-title">SAPO<br><span>NINJA</span></h1>
+    <p class="hero-subtitle">
+      Controle o sapo ninja mais veloz do pântano.<br>
+      Colete abacaxi, desvie das engrenagens e nunca caia da plataforma.
+    </p>
+    <div class="hero-buttons">
+      <a href="jogar.html" class="btn-primary">JOGAR AGORA</a>
+      <a href="#historia" class="btn-secondary">VER HISTORIA</a>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="content">
+      <div>
+        <p class="section-label">sobre o jogo</p>
+        <h2 class="section-title">O QUE E<br>SAPO NINJA?</h2>
+        <p>Sapo Ninja e um jogo de plataforma pixel art onde voce controla um sapo guerreiro em missao de coletar o maximo de abacaxi possivel.</p>
+        <p>O desafio e simples mas impiedoso: cada plataforma e uma armadilha. Engrenagens metalicas rondam o cenario, e uma queda e o fim da jornada.</p>
+        <p>Reflexo, timing e coragem definem os melhores jogadores.</p>
+      </div>
+      <div class="game-preview">
+        <img src="imgs/Captura de Tela (135).png" alt="Captura de tela sapo ninja" />
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO JOGAR -->
+  <div id="como-jogar">
+    <div class="inner">
+      <p class="section-label">controles</p>
+      <h2 class="section-title">COMO JOGAR</h2>
+      <div class="cards">
+        <div class="card">
+          <span class="card-icon">&#8592;&#8594;</span>
+          <h3>MOVER</h3>
+          <p>Use <span class="key">A</span> <span class="key">D</span> ou as setas <span class="key">&#8592;</span> <span class="key">&#8594;</span> para mover o sapo.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">&#8593;</span>
+          <h3>PULAR</h3>
+          <p>Pressione <span class="key">↑</span> ou <span class="key">ESPACO</span> para pular entre as plataformas.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">&#127821;</span>
+          <h3>COLETAR</h3>
+          <p>Passe por cima dos abacaxi para coleta-los e aumentar sua pontuacao.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HISTORIA -->
+  <div id="historia">
+    <div>
+      <p class="section-label">ficha tecnica</p>
+      <h2 class="section-title">O NINJA</h2>
+      <ul class="stat-list">
+        <li>Genero <span>Plataforma</span></li>
+        <li>Engine <span>Construct 3</span></li>
+        <li>Estilo <span>Pixel Art</span></li>
+        <li>Dificuldade <span>Alta</span></li>
+        <li>Modo <span>Single Player</span></li>
+      </ul>
+    </div>
+    <div class="lore-box">
+      <p class="section-label">// historia</p>
+      <h2 class="section-title" style="font-size:18px;">A LENDA DO SAPO NINJA</h2>
+      <p>Em um pantano esquecido entre montanhas nebulosas, vivia um sapo diferente dos outros. Enquanto seus semelhantes caçavam moscas e descansavam sob folhas de lótus, ele treinava. Dia e noite, salto apos salto, ele dominava as artes ninja.</p>
+      <p>Seu objetivo: atravessar o complexo industrial abandonado repleto de engrenagens giratórias e coletar os lendários abacaxis de ouro, frutos sagrados que conferem poder ilimitado a quem os reunir.</p>
+      <p>A missao e perigosa. As plataformas sao poucas. Os inimigos mecanicos sao implacaveis. Mas o Sapo Ninja nao tem medo. Ele tem foco, agilidade e determinacao.</p>
+      <p>Voce tem o que e preciso para guia-lo ate a vitoria?</p>
+    </div>
+  </div>
+
+  <!-- MOSTRUARIO / GALERIA -->
+  <div id="mostruario">
+    <p class="section-label">// galeria do jogo</p>
+    <h2 class="section-title">ELEMENTOS<br>DO JOGO</h2>
+
+    <div class="greeting-box">
+      <input type="text" id="player-name" placeholder="Digite seu nome, ninja..." />
+      <button onclick="greetPlayer()">ENTRAR</button>
+      <span id="greeting-msg"></span>
+    </div>
+
+    <div id="age-warning" class="age-notice">
+      ATENCAO: Conteudo restrito. Acesso negado para menores de 16 anos.
+    </div>
+
+    <div class="showcase-grid" id="showcase-content">
+      <div class="showcase-item">
+        <span class="icon">&#129367;</span>
+        <h4>SAPO NINJA</h4>
+        <p>O protagonista. Veloz, agil e determinado. Usa sua bandana vermelha como simbolo de honra.</p>
+      </div>
+      <div class="showcase-item">
+        <span class="icon">&#127821;</span>
+        <h4>ABACAXI SAGRADO</h4>
+        <p>Cada abacaxi coletado soma pontos ao placar. Colete todos para dominar o ranking.</p>
+      </div>
+       <div class="showcase-item">
+        <span class="icon">&#9881;</span>
+        <h4>ENGRENAGEM INIMIGA</h4>
+        <p>Obstaculos mecanicos que vagam pelo cenario. Um toque e o fim da jornada.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">SAPO NINJA</div>
+    <p>Desenvolvido com Construct 3 &bull;</p>
+    <p style="margin-top:8px;">
+      <a href="#hero">Voltar ao topo</a>
+      &nbsp;&bull;&nbsp;
+    <p style="margin-top:16px; font-size:10px; color:#2a4a20;">
+      &copy; <span id="footer-year"></span> Sapo Ninja. Todos os direitos reservados.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
